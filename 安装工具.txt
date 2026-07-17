@@ -1,0 +1,15 @@
+1、编程语言： Flutter（跨平台）
+
+2、操作系统
+#
+Flutter 支持 64 位版本的 Microsoft Windows 10 或更高版本。
+3、这些版本的 Windows 应包含所需的 Windows PowerShell 5 或更高版本。
+
+4、开发工具
+#
+下载并安装以下软件包的 Windows 版本：
+
+适用于 Windows 2.27 或更高版本的 Git 来管理源代码。
+
+5、Android Studio 2024.1.1 （Koala） 或更高版本，用于调试和编译适用于 Android 的 Java 或 Kotlin 代码。Flutter 需要完整版的 Android Studio。
+
